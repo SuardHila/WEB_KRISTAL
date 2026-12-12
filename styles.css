@@ -83,7 +83,7 @@ main { min-height: 65vh; }
   .menu-button { display: block; }
   .brand { grid-column: 2; }
   .brand-name { font-size: 26px; }
-  .brand-role { display: none; }
+  .brand-role { font-size: 15px; }
   .header-actions .button { display: none; }
   .primary-nav { display: none; position: absolute; top: 100%; left: 0; right: 0; height: auto; padding: 18px 24px 24px; background: var(--bg); border-bottom: 1px solid var(--border); flex-direction: column; gap: 8px; align-items: stretch; }
   .primary-nav.open { display: flex; }
